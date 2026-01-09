@@ -1,0 +1,32 @@
+<%-include("navbar.ejs")%>
+<div class="container-fluid bg-white p-4 " >
+    <h1>Add slider</h1>
+    <form action="/admin/slider" method="post" enctype="multipart/form-data">
+    <div class="row">
+        <div class="col-md-4 mt-4">
+            Enter Title
+            <input type="text" name="title" class="form-control" id="">
+        </div>
+        <div class="col-md-8 mt-4">
+            Slider detiles
+            <textarea name="details" class="form-control" id=""></textarea>
+            </div>
+             <div class="col-md-4 mt-4">
+                Button Text
+                <input class="form-control" type="text" name="btn_text" id="">
+            </div>
+            <div class="col-md-4 mt-4">
+                Button URL
+                <input class="form-control" type="text" name="btn_url" id="">
+            </div>
+            <div class="col-md-4 mt-4">
+                Slider image
+                <input type="file" name="slider_image" class="form-control" id="">
+            </div>
+            <div class="col-md-12 mt-4 text-center">
+                <button class="btn btn-primary">Add Slider</button>
+            </div>
+    </div>
+    </form>
+</div>
+<%-include("footer.ejs")%>
